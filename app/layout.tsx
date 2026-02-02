@@ -21,7 +21,7 @@ export default async function RootLayout({
   // const user = await getUser();
   // const data = await getData(user?.id as string);
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${inter.className} 
         `}
